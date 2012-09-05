@@ -28,9 +28,13 @@
 * смещение элемента в рамках сегмента
 
 `struct _sc_addr
+
 {
+
     sc_addr_seg seg;
+
     sc_addr_offset offset;
+
 };
 `
 
@@ -38,6 +42,7 @@
 
 `
  #define SC_ADDR_MAKE_EMPTY(addr) { (addr).seg = 0; (addr).offset = 0; }
+
  #define SC_ADDR_IS_EMPTY(addr) (((addr).seg == 0) && ((addr).offset == 0))
 `
 
