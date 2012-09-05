@@ -38,7 +38,9 @@
 
 > SC-адрес, в котором номер сегмента и смещение равны 0 является пустым. Таким образом в нулевом сегменте не может хранится элемент со смещением 0.
 
-> #define SC_ADDR_MAKE_EMPTY(addr) { (addr).seg = 0; (addr).offset = 0; }
-> #define SC_ADDR_IS_EMPTY(addr) (((addr).seg == 0) && ((addr).offset == 0))
+<pre>
+#define SC_ADDR_MAKE_EMPTY(addr) { (addr).seg = 0; (addr).offset = 0; }
+#define SC_ADDR_IS_EMPTY(addr) (((addr).seg == 0) && ((addr).offset == 0))
+</pre>
 
 ### Сегмент
