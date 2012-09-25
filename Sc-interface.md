@@ -1,7 +1,7 @@
 Инициализация sc-памяти. В качестве параметра этой функции указывается путь на файловой системе, где будет храниться содержимое памяти.
-`
+<pre>
 sc_bool sc_memory_initialize(const sc_char *repo_path);
-`
+<pre>
 
 `
 void sc_memory_shutdown();
