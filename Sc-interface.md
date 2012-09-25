@@ -68,9 +68,10 @@ sc_result sc_memory_set_link_content(sc_addr addr, const sc_stream *stream);
 **sc-адрес**
 
 SC-адреса используемые в сетевом протоколе идентичны тем, которые используются в sc-памяти.
-<pre>
-сегмент - **4 байта**
-смещение - **4 байта**
-</pre>
+<table>
+ <tr>
+  <th></th>
+ </tr>
+</table>
 
 **sctp-команда**
