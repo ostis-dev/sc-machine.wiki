@@ -9,7 +9,7 @@ void sc_memory_shutdown();
 
 <pre>
 sc_bool sc_memory_is_initialized();
-<pre>
+</pre>
 
 <pre>
 sc_bool sc_memory_is_element(sc_addr addr);
