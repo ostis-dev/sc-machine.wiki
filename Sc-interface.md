@@ -1,3 +1,4 @@
+## Программный интерфейс работы с sc-памятью на уровне библиотеки
 Инициализация sc-памяти. В качестве параметра этой функции указывается путь на файловой системе, где будет храниться содержимое памяти. Если память инициализированна, то возвращаемое значение равно _SC_TRUE_, иначе возвращается _SC_FALSE_.
 <pre>
 sc_bool sc_memory_initialize(const sc_char *repo_path);
@@ -58,3 +59,5 @@ sc_result sc_memory_get_arc_end(sc_addr addr, sc_addr *result);
 <pre>
 sc_result sc_memory_set_link_content(sc_addr addr, const sc_stream *stream);
 </pre>
+
+## Сетевой интерфейс работы с sc-памятью
