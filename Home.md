@@ -13,3 +13,7 @@ SC-машина состоит из трех компонентов:
 * [sc-память](wiki/sc-memory)
 * [интерфейс доступа к sc-памяти](wiki/sc-interface)
 * [интерпретатор SCP](wiki/scp)
+
+## Сборка проекта
+* [linux](wiki/linux_build)
+* [windows](wiki/windows_build)
