@@ -16,4 +16,4 @@ SC-машина состоит из трех компонентов:
 
 ## Сборка проекта
 * [linux](wiki/linux_build)
-* [windows](wiki/windows_build)
+* [windows](wiki/windows build)
