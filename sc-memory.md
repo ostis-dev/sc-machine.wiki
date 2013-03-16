@@ -22,6 +22,43 @@
 * **sc-коннектор** (sc-элементы, которые могут соединять другие sc-элементы. К ним относятся: sc-дуги и sc-пары)
 * **sc-ссылка**
 
+Решается данная проблема использованием union:
+<pre>
+struct _sc_arc_info
+{
+    sc_addr begin;
+    sc_addr end;
+    sc_addr next_out_arc; // sc-addr of next output arc in list
+    sc_addr next_in_arc; // sc-addr of next input arc in list
+#if USE_TWO_ORIENTED_ARC_LIST
+    sc_addr prev_out_arc; // sc-addr of pevious output arc in list
+    sc_addr prev_in_arc; // sc-addr of previous input arc in list
+#endif
+};
+
+#define CONTENT_DATA_LEN 32
+struct _sc_content
+{
+    char data[CONTENT_DATA_LEN];
+    sc_uint8 len;
+};
+
+struct _sc_element
+{
+    sc_type type; // sc-element type
+    sc_uint32 create_time_stamp;
+    sc_uint32 delete_time_stamp;
+
+    sc_addr first_out_arc;
+    sc_addr first_in_arc;
+    union
+    {
+        sc_content content;
+        sc_arc_info arc;
+    };
+};
+</pre>
+
 ### sc-адрес
 В рамках sc-памяти используется сегментная адресация. Таким образом sc-адрес состоит из двух частей:
 * номер сегмента
