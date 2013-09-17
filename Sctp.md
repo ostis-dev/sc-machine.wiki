@@ -152,37 +152,37 @@ SCTP-результат состоит из двух частей:
  <tr>
 
  <tr>
-  <td>1</td>
+  <td>2</td>
   <td>3f_a_f</td>
  <tr>
 
  <tr>
-  <td>2</td>
+  <td>3</td>
   <td>5f_a_a_a_f</td>
  <tr>
 
  <tr>
-  <td>3</td>
+  <td>4</td>
   <td>5_a_a_f_a_f</td>
  <tr>
 
  <tr>
-  <td>4</td>
+  <td>5</td>
   <td>5_f_a_f_a_f</td>
  <tr>
 
  <tr>
-  <td>4</td>
+  <td>6</td>
   <td>5_f_a_f_a_a</td>
  <tr>
 
  <tr>
-  <td>4</td>
+  <td>7</td>
   <td>5_f_a_a_a_a</td>
  <tr>
 
  <tr>
-  <td>4</td>
+  <td>8</td>
   <td>5_a_a_f_a_a</td>
  <tr>
 
