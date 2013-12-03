@@ -1,2 +1,2 @@
-* [Спецификация протокола SCTP] (wiki/sctp)
-* [SCTP сервер] (wiki/sctp-server)
+* [Спецификация протокола SCTP] (sctp)
+* [SCTP сервер] (sctp-server)
