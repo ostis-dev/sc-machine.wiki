@@ -4,7 +4,7 @@
 ## Компоненты
 * [sc-память](wiki/sc-memory)
 * [программный интерфейс доступа к sc-памяти](wiki/sc-interface)
-* [Сетевой интерфейс доступа к памяти SCTP](wiki/sc-interface-network)
+* [сетевой интерфейс доступа к памяти SCTP](wiki/sc-interface-network)
 * [интерпретатор SCP](wiki/scp)
 
 ## Сборка проекта
