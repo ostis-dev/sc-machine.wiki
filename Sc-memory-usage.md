@@ -3,6 +3,9 @@
     [memory]
     max_loaded_segments = 16      # максимально допустимое количество сегментов. По умолчанию оно равно 65536
 
+    [filememory]
+    engine = filesystem     # используемая реализация файловой памяти: filesystem, redis
+
     [redis]
     host = 127.0.0.1      # ip-адрес сервера для подклчения redis
     port = 6379       # порт для соединения с сервером redis
