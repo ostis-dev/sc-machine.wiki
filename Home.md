@@ -8,5 +8,5 @@
 * [интерпретатор SCP](wiki/scp)
 
 ## Сборка проекта
-* [linux](wiki/linux_build)
+* [linux](wiki/Linux build)
 * [windows](wiki/windows build)
