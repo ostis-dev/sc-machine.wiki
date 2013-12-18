@@ -10,6 +10,4 @@ Build from sources
 
 >    make
 
-Installing
->    sudo make install
     
