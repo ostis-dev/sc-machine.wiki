@@ -5,6 +5,7 @@
 * [sc-память](wiki/sc-memory)
 * [программный интерфейс доступа к sc-памяти](wiki/sc-interface)
 * [сетевой интерфейс доступа к памяти SCTP](wiki/sc-interface-network)
+* [агенты машины обработки знаний](wiki/sc-kpm)
 * [интерпретатор SCP](wiki/scp)
 
 ## Сборка проекта
