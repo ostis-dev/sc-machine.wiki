@@ -367,7 +367,7 @@ SCTP-результат состоит из двух частей:
   </td>
  </tr>
 
- <tr style="background-color: #faaaaa;">
+ <tr style="background-color: #faaaaa !important;">
   <td>0xA3</td>
   <td>Получение версии протокола</td>
   <td></td>
