@@ -17,47 +17,10 @@
 
 ![Сегменты в sc-памяти](http://github.com/deniskoronchik/sc-machine/wiki/images/sc-memory/segments.png)
 
-Очевидно, что для того чтобы сегменты имели фиксированный размер в байтах необходимо, чтобы каждый sc-элемент хранимый в сегменте был фиксированного размера. В sc-памяти можно выделить 3 типа sc-элементов, которые отличаются хранимой о них информации:
+В sc-памяти можно выделить 3 типа sc-элементов, которые отличаются хранимой о них информации:
 * **sc-узел**
 * **sc-коннектор** (sc-элементы, которые могут соединять другие sc-элементы. К ним относятся: sc-дуги и sc-пары)
 * **sc-ссылка**
-
-Решается данная проблема использованием union:
-<pre>
-struct _sc_arc_info
-{
-    sc_addr begin;
-    sc_addr end;
-    sc_addr next_out_arc; // sc-addr of next output arc in list
-    sc_addr next_in_arc; // sc-addr of next input arc in list
-#if USE_TWO_ORIENTED_ARC_LIST
-    sc_addr prev_out_arc; // sc-addr of pevious output arc in list
-    sc_addr prev_in_arc; // sc-addr of previous input arc in list
-#endif
-};
-
-#define CONTENT_DATA_LEN 32
-struct _sc_content
-{
-    char data[CONTENT_DATA_LEN];
-    sc_uint8 len;
-};
-
-struct _sc_element
-{
-    sc_type type; // sc-element type
-    sc_uint32 create_time_stamp;
-    sc_uint32 delete_time_stamp;
-
-    sc_addr first_out_arc;
-    sc_addr first_in_arc;
-    union
-    {
-        sc_content content;
-        sc_arc_info arc;
-    };
-};
-</pre>
 
 ### sc-адрес
 В рамках sc-памяти используется сегментная адресация. Таким образом sc-адрес состоит из двух частей:
@@ -81,3 +44,10 @@ struct _sc_element
 </pre>
 
 ### Сегмент
+
+### Блокировки
+
+На блокировки и синхронизацию потоков отведено 2 байта в каждом sc-элементе. Первый байт используется как маска для блокировки, которая указывает на группы пользователей на которых распространяется блокировка. Второй байт используется для указания типа блокировки. Возможны следующие типы блокировок:
+* блокировка на добавление/удаление входящих/выходящих дуг
+* блокировка на удаление/изменение элемента
+* блокировка на чтение состояния элемента
