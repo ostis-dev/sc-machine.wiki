@@ -5,6 +5,7 @@
 
     [Repo]
     Path = /home/user/repo      # путь к папке в которой расположен репозиторий
+    SavePeriod = 3600           # период сохранения состояния памяти (секунды)
 
     [Extensions]
     Directory = /home/user/sc-machine/bin/extensions      # путь к папке в которой расположены библиотеки расширения для sc-машины
