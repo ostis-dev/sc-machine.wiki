@@ -1,9 +1,7 @@
 Сборка работает под Visual Studio 2013:
  * Скачать исходные коды sc-machine.
- * Установить glib с помощью NuGet:
-<pre>
-В Visual studio Tools->Library Package Manager->Package Manager Console. В консоли выполнить команду: Install-Package glib
-
+ * Запустить cmake
+ * Установить redis для windows: https://github.com/MSOpenTech/redis/releases
 </pre>
 
 ### Старая версия
