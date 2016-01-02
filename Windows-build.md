@@ -1,4 +1,5 @@
 Сборка работает под Visual Studio 2013:
+ * установить jre http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html
  * Скачать исходные коды sc-machine.
  * Запустить cmake (при сборке для Visual Studio нужно добавить CMAKE_PREFIX_PATH=<путь к qt>. Например: CMAKE_PREFIX_PATH=D:\Qt\5.5\msvc2013_64\)
  * Установить redis для windows: https://github.com/MSOpenTech/redis/releases
