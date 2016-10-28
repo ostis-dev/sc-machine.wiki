@@ -1,11 +1,11 @@
 # Documentation
 * [Build](build)
 * [C++ Development](cpp_dev)
- * [Knowledge processing machine](cpp/kpm)
- * [Meta programming](cpp/meta)
- * [Sc-element types](cpp/sc_types)
- * [Templates](cpp/templates)
-* [Modules]modules)
+ * [Knowledge processing machine](cpp_kpm)
+ * [Meta programming](cpp_meta)
+ * [Sc-element types](cpp_sc_types)
+ * [Templates](cpp_templates)
+* [Modules](cpp_modules)
 
 ## Структура sc-машины.
 ![Структура sc-машины](http://github.com/deniskoronchik/sc-machine/wiki/images/structure.png)
