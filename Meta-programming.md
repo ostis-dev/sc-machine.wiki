@@ -1,4 +1,3 @@
-# Meta programming
 
 **Content**
 * [Syntax](#syntax)

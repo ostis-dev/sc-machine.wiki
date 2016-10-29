@@ -1,4 +1,3 @@
-# Knowledge processing machine
 
 **Content**
 * [ScModule](#scmodule)

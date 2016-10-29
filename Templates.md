@@ -1,4 +1,3 @@
-# Templates
 
 **Content**
 * [ScTemplate](#sctemplate)
@@ -15,7 +14,7 @@ There are list of available classes to work with templates:
 * `ScTemplateGenResult` - represent result of generation by template.
 
 ## ScTemplate
-Class to work with templates in c++. Before reading this paragraph you need to read common [information about types](cpp_sc_types).
+Class to work with templates in c++. Before reading this paragraph you need to read common [information about types](Sc-element-types).
 
 Let use `f` symbols for constant parameter of template. Let use `a` symbol for a variable parameter of template. Then template to search all output edges from specified sc-element will be a triple:
 * where first element is known `f`;

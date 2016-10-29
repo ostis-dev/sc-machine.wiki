@@ -1,4 +1,3 @@
-# Sc-element types
 > TODO: Describe types there
 
 > TODO: Types compare during search
