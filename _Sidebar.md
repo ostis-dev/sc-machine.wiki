@@ -4,5 +4,6 @@
   * [Meta programming](Meta-programming)
   * [Sc-element types](Sc-element-types)
   * [Templates](Templates)
+  * [SCs utils](SCs-utils)
 * [Linux build](Linux-build)
 * [Windows build](Windows-build)
