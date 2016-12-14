@@ -13,7 +13,7 @@ Message text should start from an upper case letter. If commit doesn't fix or im
 Possible tags:
 * `[cpp]` - use, when you made changes in cpp wrapper code
 * `[memory]` - use, when you made changes in c core code
-* `[tests]` - use, when you made changes in tests
+* `[tests]` or `[test]` - use, when you made changes in tests
 * `[tools]` - use, when you made changes in tools
 * `[builder]` - use, when you made changes in builder tools
 * `[codegen]` - use, when you made changes in code generator
