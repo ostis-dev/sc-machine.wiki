@@ -18,5 +18,20 @@ git merge upstream/master
 git push origin master
 ```
 
+### Rebase
+To rebase your branch to master:
+```sh
+git checkout yourbranch
+git rebase master
+```
+
+If you have any problems, then:
+* redo
+```sh
+git rebase --abort
+```
+* ask in 
+[![Join the chat at https://gitter.im/ostis-dev/sc-machine](https://badges.gitter.im/ostis-dev/sc-machine.svg)](https://gitter.im/ostis-dev/sc-machine?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 ### Common rules
 * use `git rebase` instead of `merge`. [More documentation about this command](https://git-scm.com/docs/git-rebase) This command just try to apply your commits (from current branch to commits in specified branch)
