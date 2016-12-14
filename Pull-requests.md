@@ -7,7 +7,7 @@ This page describes rules to create Pull Requests.
 [cpp] Colored log output
 [cpp][test] Add unit test for ScEvent class
 [kpm][search] Relation type check added
-<pre>
+</pre>
 
 * Each commit in Pull request should be an atomic. Another word implement or fix one feature. For example:
 <pre>
