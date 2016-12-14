@@ -41,8 +41,8 @@ Each commit should have not much differences excluding cases, with:
 
 **Do atomic commits for each changes.** For example if you rename some members in `ClassX` and `ClassY`, then do two commits:
 <pre>
-[renames] Rename members in ClassX according to codestyle
-[renames] Rename members in ClassY according to codestyle
+[refactor] Rename members in ClassX according to codestyle
+[refactor] Rename members in ClassY according to codestyle
 </pre>
 
 **Do not mix codestyle changes and any logical fixes in one commit**
