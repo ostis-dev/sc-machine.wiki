@@ -20,3 +20,13 @@ Init commit
 </pre>
 
  In this example we add class to work with console (where implemented colored output), then **in another commit** we had implementation of colored log output
+
+* Each commit should have not much differences excluding cases, with:
+ * CodeStyle changes;
+ * Renames;
+ * Code formating;
+Do atomic commits for each changes. For example if you rename some members in `ClassX` and `ClassY`, then do two commits:
+<pre>
+[renames] Rename members in ClassX according to codestyle
+[renames] Rename members in ClassY according to codestyle
+</pre>
