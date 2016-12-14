@@ -55,7 +55,7 @@ Each pull request with many changes, that not possible to review (excluding code
 For each pull request you should do:
 * update `doc/changelog` file according to your commits
 * ensure prepare updates for documentation
-* implement `tests` for each new feature
+* implement cover each new feature by tests
 
 ***
 After prepare pull request an automation tests will run on it. If any test doesn't passed, then pull request couldn't be merged and you should to fix it.
