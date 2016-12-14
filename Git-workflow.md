@@ -1,5 +1,5 @@
-### Init
-To init your repo do:
+### Initialize
+To initialize your repo do:
  * make fork from `https://github.com/ostis-dev/sc-machine`
  * clone your fork to your machine and prepare
 ```sh
