@@ -46,3 +46,8 @@ Each commit should have not much differences excluding cases, with:
 </pre>
 
 **Do not mix codestyle changes and any logical fixes in one commit**
+
+***
+_**All commit, that not applies to this rules, should be split by this rules. Another way they will be rejected with Pull request.**_
+### Pull request
+All Pull requests with many changes, that not possible to review, will be rejected.
