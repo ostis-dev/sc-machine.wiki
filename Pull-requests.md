@@ -50,4 +50,4 @@ Each commit should have not much differences excluding cases, with:
 ***
 _**All commit, that not applies to this rules, should be split by this rules. Another way they will be rejected with Pull request.**_
 ### Pull request
-All Pull requests with many changes, that not possible to review, will be rejected.
+Each pull request with many changes, that not possible to review (excluding codestyle, rename changes), will be rejected.
