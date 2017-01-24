@@ -44,7 +44,7 @@ After that you need to create two files (cpp, hpp):
 #pragma once
 
 #include "sc_memory.h"
-#include "wrap/sc_module.hpp"
+#include "cpp/sc_module.hpp"
 
 #include "nl.generated.hpp"
 
