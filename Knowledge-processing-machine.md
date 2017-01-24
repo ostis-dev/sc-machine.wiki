@@ -338,3 +338,12 @@ auto check = [](ScAddr const & listenAddr,
 ScWaitCondition<ScEventAddInputEdge> waiter(ctx, addr, SC_WAIT_CHECK(check));
 waiter.Wait();
 ```
+
+There are some preimplemented most common waiters:
+* `ScWaitActionFinished` - wait until specified `command` will be finished. Example:
+```cpp
+...
+ScWaitActionFinished waiter(ctx, commandAddr);
+waiter.Wait();
+...
+```
